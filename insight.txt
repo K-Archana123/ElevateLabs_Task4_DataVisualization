@@ -1,0 +1,10 @@
+Financial Sales Dashboard - Key Insights
+
+• Total Sales: 119.92M
+• Total Profit: 17.14M
+• Units Sold: 1.13M
+• Dashboard covers 13 countries.
+• Government segment contributes the highest sales.
+• Paseo is the highest profit-generating product.
+• Monthly sales trend shows peak sales during October.
+• Interactive slicers allow filtering by Country, Segment, and Year.
